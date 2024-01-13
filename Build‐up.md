@@ -1,5 +1,3 @@
-# Build-up
-
 Build-up means helping to convert the ULB campus from its
 normal state to FOSDEM. It means moving a lot of equipment
 around, covering walls with brown paper and adding signs so
@@ -10,7 +8,7 @@ done by the **per-building coordinator**. Normally, you'll
 start in one building and then move to other buildings
 depending on demand.
 
-## What you will do
+# What you will do
 * Cover up the university announcement boards with brown
   paper.
 * Kit out devrooms with signs and garbage bags.
@@ -23,18 +21,18 @@ depending on demand.
 * Build up the infodesk (tables, chairs, table cloths
   and signs).
 
-## What you should take
+# What you should take
 * It is February, it might be chilly or rainy. Best to
   bring a coat and some warm clothing.
 * Bring some worker gloves. We will have some, but probably
   not enough.
 
-## Where you should go
+# Where you should go
 ![H Infodesk](H_infodesk.png "H infodesk")
 
 * Come to the H infodesk (H-2 - purple dot).
 
-## Timing
+# Timing
 | Time | What |
 |------|--------------------|
 | 12:00 - 13:00 | Aim to arrive at the ULB. It's not a problem if you are a bit later, we will be busy till about 21:00. **Note that there is no lunch provided!** |
