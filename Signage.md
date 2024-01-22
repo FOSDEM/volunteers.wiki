@@ -1,20 +1,18 @@
-# Signage instructions
-
-## Outside
+# Outside
 * An outside sign is a plastic arrow, printed on both sides.
 * Each arrow has two holes in them for attaching with zip ties or wire.
 * Accessible routes are indicated with a wheelchair.
 
-### Workflow
+## Workflow
 * On the location indicated with a star on the map, place the signs as indicated in the list.
 * Point the signs in the direction indicated with an arrow in the list (the orientation is that from the map).
 * Make sure the sign points to a logical path or road, so when people follow the sign, they arrive where they want to be.
 * Exact location and direction is based on the possiblities of every location (e.g. is there a pole somewhere close).
 
-### Map
+## Map
 ![Map](/Instructions/Common/2023_Signage_instructions_outside.png "Map")
 
-### Checklist
+## Checklist
 
 | Location | Signs | OK |
 |----------|-------|----|
@@ -35,32 +33,32 @@
 
 
 
-## Inside
+# Inside
 * *Where do I find* and *What's on in* are A1 papers to be attached to the wall with paper tape.
 * All other signs are A3 or A4 papers, also to be attached to the wall with paper tape.
 
-### Workflow
+## Workflow
 * *Where do I find*-signs are marked with the exact location (see map).
   * For UB4/UB5, there is no map. Put the signs in front of the elevator.
 * *What's on in*-signs are not marked; put one for Saturday and one for Sunday next to each *Where do I find*-sign.
 * Circles on the map denote locations for other signs; see the list on what signs and what direction they point in.
 * On all devroom doors, put a laminated open/close sign (use gaffa tape or it won't stay on) and a (paper) sign with the name of the devroom.
 
-### Maps
-#### K
+## Maps
+### K
 ![Map](/Instructions/K/2023_K_K1_Signage_instructions.png "Map")
 ![Map](/Instructions/K/2023_K_K2_Signage_instructions.png "Map")
 ![Map](/Instructions/K/2023_K_K3_Signage_instructions.png "Map")
 ![Map](/Instructions/K/2023_K_K4_Signage_instructions.png "Map")
-#### F
+### F
 ![Map](/Instructions/F/2023_Signage_instructions_F_1.png "Map")
 ![Map](/Instructions/F/2023_Signage_instructions_F_2.png "Map")
-#### Janson
+### Janson
 ![Map](/Instructions/Janson/2023_Signage_instructions_J_1.png "Map")
-#### H
+### H
 ![Map](/Instructions/H/2023_Signage_instructions_H_1.png "Map")
 ![Map](/Instructions/H/2023_Signage_instructions_H_2.png "Map")
-#### AW
+### AW
 ![Map](/Instructions/AW/2023_Signage_instructions_AW_1.png "Map")
-#### U
+### U
 ![Map](/Instructions/U/2023_Signage_instructions_U_2.png "Map")
