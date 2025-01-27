@@ -28,15 +28,14 @@ depending on demand.
   not enough.
 
 # Where you should go
-![H Infodesk](H_infodesk.png "H infodesk")
+![K Infodesk](K_infodesk.png "K infodesk")
 
-* Come to the H infodesk (H-2 - purple dot).
+* Come to the K infodesk (K-1 - purple dot).
 
 # Timing
 | Time | What |
 |------|--------------------|
-| 12:00 - 13:00 | Aim to arrive at the ULB. It's not a problem if you are a bit later, we will be busy till about 21:00. **Note that there is no lunch provided!** |
+| 12:00 - 13:00 | Aim to arrive at the ULB. It's not a problem if you are a bit later, we will be busy till about 21:00. **This year, there will be lunch!** |
 | 13:00 - 18:00 | Build-up. You'll be working with the **per-building coordinator** and general coordination will be done by the volunteers team. |
-| 18:00 - 19:30 | Build-up of K. |
-| 19:30 - 20:30 | Dinner. **We provide the food for this one.** |
-| 20:30 - 21:30 | Finishing touches. You don't have to stay till the end, if you can help us till the dinner, we're already very grateful. |
+| 18:30 - 19:30 | Dinner. **We provide the food for this one.** |
+| 19:30 - 21:30 | Finishing touches. You don't have to stay till the end, if you can help us till the dinner, we're already very grateful. |
